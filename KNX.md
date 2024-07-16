@@ -4,11 +4,11 @@ Test
 
 ## 2. Geräte
 
-| Adresse | Raum | Beschreibung | Applikationsprogramm | Hersteller | Bestellnummer | Produkt |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1.1.1 | HAR | IP Interface Email- und Zeitserverfunktion | MDT technologies | SCN-IP000.03 | SCN-IP000.03 | Email für IP Interface mit Secure |
-| 1.1.3	| HAR | Schalten, Treppenhauslicht, Strom messen 12f | MDT technologies |	AMS-1216.02 | AMS-1216.02 | Schaltaktor mit Strommessung 12-fach, 12TE, 16A |
-		1.1.8	Gästezimmer		Bedienelement 6-fach/1	X X X X X	Busch-Jaeger Elektro	TB/U6.4(.8)	TB/U6.4(.8) Tacteo Bedienelement 6-fach
+| Adresse | Raum | Beschreibung | Hersteller | Bestellnummer | Produkt |
+| --- | --- | --- | --- | --- | --- |
+| 1.1.1 | HAR | IP Interface Email- und Zeitserverfunktion | MDT technologies | SCN-IP000.03 | Email für IP Interface mit Secure |
+| 1.1.3	| HAR | Schalten, Treppenhauslicht, Strom messen 12f | MDT technologies |	AMS-1216.02 | Schaltaktor mit Strommessung 12-fach, 12TE, 16A |
+| 1.1.8 | Gästezimmer | Bedienelement 6-fach/1	| Busch-Jaeger Elektro | TB/U6.4(.8) | Tacteo Bedienelement 6-fach |
 		1.1.12	Küche		Melder Konstantlichtregler HKL RTR IR/3.3	X X X X X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
 		1.1.13	HAR		Binäreingang 32-fach	X X X X X	MDT technologies	BE-32000.02	BE-32000.02 Binäreingang 32-fach, 12TE, Ausführung potentialfrei
 		1.1.14	HAR		Temperaturregler 6f AP	X X - - X	MDT technologies	SCN-RT6AP.01	Temperaturregler / Sensor 6-fach AP
