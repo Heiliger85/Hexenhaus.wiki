@@ -9,14 +9,14 @@ Test
 | 1.1.1 | HAR | IP Interface Email- und Zeitserverfunktion | MDT technologies | SCN-IP000.03 | Email für IP Interface mit Secure |
 | 1.1.3	| HAR | Schalten, Treppenhauslicht, Strom messen 12f | MDT technologies |	AMS-1216.02 | Schaltaktor mit Strommessung 12-fach, 12TE, 16A |
 | 1.1.8 | Gästezimmer | Bedienelement 6-fach/1	| Busch-Jaeger Elektro | TB/U6.4(.8) | Tacteo Bedienelement 6-fach |
-		1.1.12	Küche		Melder Konstantlichtregler HKL RTR IR/3.3	X X X X X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
-		1.1.13	HAR		Binäreingang 32-fach	X X X X X	MDT technologies	BE-32000.02	BE-32000.02 Binäreingang 32-fach, 12TE, Ausführung potentialfrei
-		1.1.14	HAR		Temperaturregler 6f AP	X X - - X	MDT technologies	SCN-RT6AP.01	Temperaturregler / Sensor 6-fach AP
-		1.1.18	HAR		Dimmen 4-fach	X X X X X	MDT technologies	AKD-0401.02	AKD-0401.02 Dimmaktor 4-fach
-		1.1.19	HAR		Dimmen 4fach, HSV/RGBW LED, REG	X X X X X	MDT technologies	AKD-0424R2.02	AKD-0424R2.02 LED Controller 4 Kanal/RGBW, 2TE REG
-		1.1.41	Diele		True Presence Multisensor	X X X X X	STEINEL professional	4007841056353	STEINEL True Presence Multisensor
-		1.1.90	Garage		KNX-Gateway A04011	X X X X X	Hörmann KG Verkaufsgesellschaft	4511630	KNX-Gateway
-		1.1.120	Badezimmer		True Presence Multisensor	X X X X X	STEINEL professional	4007841056353	STEINEL True Presence Multisensor
+| 1.1.12 | Küche | Melder Konstantlichtregler HKL RTR IR/3.3 | Busch-Jaeger Elektro | 6131/21 | Busch-Präsenzmelder Mini Premium |
+| 1.1.13 | HAR | Binäreingang 32-fach | MDT technologies | BE-32000.02 | Binäreingang 32-fach, 12TE, Ausführung potentialfrei | |
+| 1.1.14 | HAR | Temperaturregler 6f AP | MDT technologies | SCN-RT6AP.01 | Temperaturregler / Sensor 6-fach AP |
+| 1.1.18 | HAR | Dimmen 4-fach | MDT technologies | AKD-0401.02 | Dimmaktor 4-fach |
+| 1.1.19 | HAR | Dimmen 4fach, HSV/RGBW LED, REG | MDT technologies | AKD-0424R2.02 | LED Controller 4 Kanal/RGBW, 2TE REG |
+| 1.1.41 | Diele | True Presence Multisensor | STEINEL professional | 4007841056353 | STEINEL True Presence Multisensor |
+| 1.1.90 | Garage | KNX-Gateway A04011 | Hörmann KG Verkaufsgesellschaft | 4511630 | KNX-Gateway |
+| 1.1.120 | Badezimmer | True Presence Multisensor | STEINEL professional | 4007841056353 | STEINEL True Presence Multisensor |
 		1.1.122	Flur		Melder Konstantlichtregler HKL RTR IR/3.3	X X - - X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
 		1.1.180	Eltern-Suit		Melder Konstantlichtregler HKL RTR IR/3.3	X X X X X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
 		1.1.200	HAR		Glastaster II Smart, Temperatur	X X X X X	MDT technologies	BE-GT2Tx.01	BE-GT2Tx.01 Glastaster II Smart mit Temperatursensor
