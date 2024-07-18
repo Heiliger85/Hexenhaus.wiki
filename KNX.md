@@ -17,12 +17,12 @@ Test
 | 1.1.41 | Diele | True Presence Multisensor | STEINEL professional | 4007841056353 | STEINEL True Presence Multisensor |
 | 1.1.90 | Garage | KNX-Gateway A04011 | Hörmann KG Verkaufsgesellschaft | 4511630 | KNX-Gateway |
 | 1.1.120 | Badezimmer | True Presence Multisensor | STEINEL professional | 4007841056353 | STEINEL True Presence Multisensor |
-		1.1.122	Flur		Melder Konstantlichtregler HKL RTR IR/3.3	X X - - X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
-		1.1.180	Eltern-Suit		Melder Konstantlichtregler HKL RTR IR/3.3	X X X X X	Busch-Jaeger Elektro	6131/21	6131/21 Busch-Präsenzmelder Mini Premium
-		1.1.200	HAR		Glastaster II Smart, Temperatur	X X X X X	MDT technologies	BE-GT2Tx.01	BE-GT2Tx.01 Glastaster II Smart mit Temperatursensor
-		1.1.210	HAR		Busspannungsversorgung mit Diagnosefunktion	X X X X X	MDT technologies	STC-0960.01	STC-0960.01 Busspannungsversorgung mit Diagnosefunktion, 960mA 
-		1.1.212	HAR		Heizungsaktor 8-fach	X X - X X	MDT technologies	AKH-0800.03	AKH-0800.03 Heizungsaktor 8-fach, 4TE, 24/230VAC
-		1.1.213	HAR		Jalousie, Rolladen mit Fahrzeitmessung 8-fach	X X X - X	MDT technologies	JAL-0810M.02	JAL-0810M.02 Jalousieaktor 8-fach mit Fahrzeitmessung, 8TE, 230VAC
+| 1.1.122 | Flur | Melder Konstantlichtregler HKL RTR IR/3.3 | Busch-Jaeger Elektro | 6131/21 | Busch-Präsenzmelder Mini Premium |
+| 1.1.180 | Eltern-Suit | Melder Konstantlichtregler HKL RTR IR/3.3 | Busch-Jaeger Elektro | 6131/21 | Busch-Präsenzmelder Mini Premium |
+| 1.1.200 | HAR | Glastaster II Smart, Temperatur | MDT technologies | BE-GT2Tx.01 | Glastaster II Smart mit Temperatursensor |
+| 1.1.210 | HAR | Busspannungsversorgung mit Diagnosefunktion | MDT technologies | STC-0960.01 | Busspannungsversorgung mit Diagnosefunktion, 960mA |
+| 1.1.212 | HAR | Heizungsaktor 8-fach | MDT technologies | AKH-0800.03 | Heizungsaktor 8-fach, 4TE, 24/230VAC |
+| 1.1.213 | HAR | Jalousie, Rolladen mit Fahrzeitmessung 8-fach | MDT technologies | JAL-0810M.02 | Jalousieaktor 8-fach mit Fahrzeitmessung, 8TE, 230VAC |
 		1.1.214	HAR		Jalousie, Rolladen mit Fahrzeitmessung 4-fach	X X X X X	MDT technologies	JAL-0410M.02	JAL-0410M.02 Jalousieaktor 4-fach mit Fahrzeitmessung, 4TE, 230VAC
 		1.1.215	HAR		Präsenzmelder MR16 360° 3 Sensoren	X X X X X	MDT technologies	SCN-P360E3.03	SCN-P360E3.03 Präsenzmelder MR16 360°
 		1.1.216	HAR		Schalten, Treppenlicht, Strom messen 8-fach	X X X X X	MDT technologies	AMI-0816.03	AMI-0816.03 Schaltaktor mit Strommessung 8-fach, 8TE REG, 16/20A
