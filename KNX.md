@@ -8,7 +8,7 @@ Test
 | ---| ---| ---| ---| ---| ---|
 | 1.1.1| HAR| IP Interface Email- und Zeitserverfunktion| MDT technologies| SCN-IP000.03| Email für IP Interface mit Secure|
 | 1.1.3| HAR| Schalten, Treppenhauslicht, Strom messen 12f| MDT technologies| AMS-1216.02| Schaltaktor mit Strommessung 12-fach, 12TE, 16A|
-| 1.1.8| Gästezimmer| Bedienelement 6-fach/1| Busch-Jaeger Elektro| TB/U6.4(.8)| Tacteo Bedienelement 6-fach|
+| 1.1.8| Gäste| Bedienelement 6-fach/1| Busch-Jaeger Elektro| TB/U6.4(.8)| Tacteo Bedienelement 6-fach|
 | 1.1.12| Küche| Melder Konstantlichtregler HKL RTR IR/3.3| Busch-Jaeger Elektro| 6131/21| Busch-Präsenzmelder Mini Premium|
 | 1.1.13| HAR| Binäreingang 32-fach| MDT technologies| BE-32000.02| Binäreingang 32-fach, 12TE, Ausführung potentialfrei|
 | 1.1.14| HAR| Temperaturregler 6f AP| MDT technologies| SCN-RT6AP.01| Temperaturregler/Sensor 6-fach AP|
@@ -16,9 +16,9 @@ Test
 | 1.1.19| HAR| Dimmen 4fach, HSV/RGBW LED, REG| MDT technologies| AKD-0424R2.02| LED Controller 4 Kanal/RGBW, 2TE REG|
 | 1.1.41| Diele| True Presence Multisensor| STEINEL professional| 4007841056353| STEINEL True Presence Multisensor|
 | 1.1.90| Garage| KNX-Gateway A04011| Hörmann KG Verkaufsgesellschaft| 4511630| KNX-Gateway|
-| 1.1.120| Badezimmer| True Presence Multisensor| STEINEL professional| 4007841056353| STEINEL True Presence Multisensor|
+| 1.1.120| Bad| True Presence Multisensor| STEINEL professional| 4007841056353| STEINEL True Presence Multisensor|
 | 1.1.122| Flur| Melder Konstantlichtregler HKL RTR IR/3.3| Busch-Jaeger Elektro| 6131/21| Busch-Präsenzmelder Mini Premium|
-| 1.1.180| Eltern-Suit| Melder Konstantlichtregler HKL RTR IR/3.3| Busch-Jaeger Elektro| 6131/21| Busch-Präsenzmelder Mini Premium|
+| 1.1.180| Eltern| Melder Konstantlichtregler HKL RTR IR/3.3| Busch-Jaeger Elektro| 6131/21| Busch-Präsenzmelder Mini Premium|
 | 1.1.200| HAR| Glastaster II Smart, Temperatur| MDT technologies| BE-GT2Tx.01| Glastaster II Smart mit Temperatursensor|
 | 1.1.210| HAR| Busspannungsversorgung mit Diagnosefunktion| MDT technologies| STC-0960.01| Busspannungsversorgung mit Diagnosefunktion, 960mA|
 | 1.1.212| HAR| Heizungsaktor 8-fach| MDT technologies| AKH-0800.03| Heizungsaktor 8-fach, 4TE, 24/230VAC|
