@@ -32,6 +32,39 @@ Test
 | 1.1.241| HAR| Wetterstation Home| MDT technologies| SCN-WS3HW.01| Wetterstation Home|
 | 1.1.243| HAR| SensIQ Serie| STEINEL professional| 4007841059xxx| STEINEL SensIQ Serie|
 
+zu 1.1.212 HAR| Heizungsaktor 8-fach| MDT technologies| AKH-0800.03| Heizungsaktor 8-fach, 4TE, 24/230VAC|
+Kanal A: Kinderzimmer
+Ausgang:
+PWM Zyklus: 14 min zu 16 min
+
+Kanal B: Gästezimmer
+Ausgang:
+PWM Zyklus: 7 min zu 9 min
+
+Kanal C: Diele
+Ausgang:
+PWM Zyklus: 11 min zu 13 min
+
+Kanal D: Küche
+Ausgang:
+PWM Zyklus: 16 min zu 18 min
+
+Kanal E: Essszimmer/Wohnzimmer
+Kopie aus Küche
+
+Kanal F: Badezimmer
+Ausgang:
+PWM Zyklus: 10 min zu 12 min
+
+Kanal G: Schlafzimmer
+Ausgang:
+PWM Zyklus: 10 min zu 12 min
+
+Kanal H: Elternbad
+Ausgang:
+PWM Zyklus: 8 min zu 10 min
+
+
 ## 3. Gruppenadressen
 
 ## 4. Logik
